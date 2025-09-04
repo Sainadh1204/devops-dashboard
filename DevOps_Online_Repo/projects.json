@@ -1,0 +1,28 @@
+{
+  "Beginner": [
+    {
+      "title": "Dockerize_Angular_App",
+      "desc": "Dockerize an existing Angular app, create Dockerfile, run locally.",
+      "link": "Beginner/Dockerize_Angular_App/README.md"
+    },
+    {
+      "title": "Basic_CI_CD",
+      "desc": "GitHub Actions pipeline to build & test on push.",
+      "link": "Beginner/Basic_CI_CD/README.md"
+    }
+  ],
+  "Intermediate": [
+    {
+      "title": "AWS_Terraform_Deployment",
+      "desc": "Use Terraform to provision EC2, S3 and deploy static site.",
+      "link": "Intermediate/AWS_Terraform_Deployment/README.md"
+    }
+  ],
+  "Advanced": [
+    {
+      "title": "MultiCloud_K8s",
+      "desc": "Deploy app across EKS & GKE with Terraform and GitHub Actions.",
+      "link": "Advanced/MultiCloud_K8s/README.md"
+    }
+  ]
+}

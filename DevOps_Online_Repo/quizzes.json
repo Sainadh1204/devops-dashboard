@@ -1,0 +1,32 @@
+{
+  "Git and Version Control": {
+    "description": "Basics of Git, branching, PRs, merging.",
+    "questions": [
+      {
+        "q": "What command stages changes for commit?",
+        "a": "git add"
+      },
+      {
+        "q": "How do you create a new branch?",
+        "a": "git branch <name> or git checkout -b <name>"
+      },
+      {
+        "q": "What is a pull request?",
+        "a": "A request to merge changes from one branch to another"
+      }
+    ]
+  },
+  "Docker and Containers": {
+    "description": "Docker images, containers, volumes.",
+    "questions": [
+      {
+        "q": "Which command builds a Docker image from a Dockerfile?",
+        "a": "docker build"
+      },
+      {
+        "q": "How do you run a container detached?",
+        "a": "docker run -d"
+      }
+    ]
+  }
+}
